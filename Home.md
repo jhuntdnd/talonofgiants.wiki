@@ -2,4 +2,6 @@
 
 This will serve as a repository for world lore known to the player characters, campaign recaps/history, and other resources relevant to the campaign.
 
-[Click here for current session information](https://github.com/jhuntdnd/talonofgiants/wiki/Current-Session)
+## Important Links
+* [Current Session Info](https://github.com/jhuntdnd/talonofgiants/wiki/Current-Session)
+* [D&D 5e Basic Rules](https://media.wizards.com/2018/dnd/downloads/DnD_BasicRules_2018.pdf)
