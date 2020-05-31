@@ -3,8 +3,12 @@ A large, grassy plain flanked on the east and west by steep, jagged mountains. T
 
 ## Known Locations:
 * The Thirsty Wyrm (Tavern)
-* The Crab Tunnels (Cave Network)
 
 ## Known NPCs:
 * Glint Ambershard (Barkeep)
 * Beyla Ambershard (Barkeep)
+
+## Nearby Locations:
+* North/South: Asmel's Pass (Road)
+* North: The Draconic Fields (Plains/Hills)
+* South: The Golden Road (Plains/Hills)
