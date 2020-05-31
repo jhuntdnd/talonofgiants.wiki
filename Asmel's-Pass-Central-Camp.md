@@ -15,3 +15,5 @@ Given that Asmel's Pass is a very heavily traveled trade route between the rich 
 * North/South: Asmel's Pass (Road)
 * North: The Draconic Fields (Plains/Hills)
 * South: The Golden Road (Plains/Hills)
+* East: The Dwarven Tunnels (Region)
+* West: The Dragons (Mountains)
