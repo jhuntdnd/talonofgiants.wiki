@@ -2,4 +2,4 @@
 
 This will serve as a repository for world lore known to the player characters, campaign recaps/history, and other resources relevant to the campaign.
 
-[Current Session Information](https://github.com/jhuntdnd/talonofgiants/wiki/Current-Session)
+[Click here for current session information](https://github.com/jhuntdnd/talonofgiants/wiki/Current-Session)
