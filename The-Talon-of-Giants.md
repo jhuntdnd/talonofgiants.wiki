@@ -14,3 +14,9 @@ Feygarden: The enchanted forest home of the Elves. This forest once stretched no
 The Verdant: The North Verdant is the green, pastoral home of the Halflings. A vast, agricultural garden of peaceful communities with large farms and well-kept groves. Further south, the Hill Gnomes live in small, industrial towns, cities and sailing ports. In the deep south of the verdant, the Forest Gnomes live in a vast network of small treehouse villages.
 
 The Dust Sea: This desert was once the home of a vast, magical civilization of which little is known. Their ruins and powerful magical artifacts remain, however, and the nomadic Tabaxi (Catfolk) may often be found in encampments near the ruins, searching beneath the dunes for the ancient secrets they hold.
+
+Deepmarsh: A vast, humid, subtropical swamp; home to the Orcs and the Lizardfolk. Prior to the death of the Human king Tarthus, a common punishment for humans found guilty of a crime would be banishment to this harsh and unforgiving region. Over time, those humans who could survive in the swamps integrated and intermarried with the local population and, by now, entire villages of so-called "Half-Orcs" are not an uncommon sight.
+
+Crown of the World: A land of fire and steep, volcanic mountains. Home of the Dragons, Humanoids are forbidden from entering this land (with the exception of a select few Dragonborn, who serve as messengers and diplomats between the Dragons and Humanoids).
+
+The Fangs: Very little is known about this ashen, volcanic wasteland. From the sea, it appears as a ring of sharp, jagged peaks known as "The Fangs." It is said that no adventurer foolish enough to venture here has ever returned.
