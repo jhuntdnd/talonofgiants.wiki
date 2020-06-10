@@ -5,6 +5,6 @@ Province: [Dragon's Peace](https://github.com/jhuntdnd/talonofgiants/wiki/Dragon
 Continent: The Talon of Giants
 
 ### Player characters
-"Crisfire", Hald-Elf Bard, played by Luke
-"Osfyr", Half-Elf Paladin, played by Jon
+"Crisfire", Hald-Elf Bard, played by Luke  
+"Osfyr", Half-Elf Paladin, played by Jon  
 "Jendrick", Warforged Wizard, played by Wild Bill
