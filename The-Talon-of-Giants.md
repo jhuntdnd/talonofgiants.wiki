@@ -11,7 +11,7 @@ The Warring Kingdoms: Upon the death of the Human king Tarthus, he left behind n
 
 Feygarden: The enchanted forest home of the Elves and Fey Creatures. This forest once stretched north to Dragon's Peace, but four centuries ago the Mountain Dwarfs cleared a path to the sea, and relations between Dwarf and Elf have been tense ever since.
 
-The Verdant: The North Verdant is the green, pastoral home of the Halflings. A vast, agricultural garden of peaceful communities with large farms and well-kept groves. Further south, the Hill Gnomes live in small, industrial towns, cities and sailing ports. In the deep south of the verdant, the Forest Gnomes live in a vast network of small treehouse villages.
+The Verdant: The North Verdant is the green, pastoral home of the Halflings; a vast, agricultural garden of peaceful communities with large farms and well-kept groves. Further south, the Hill Gnomes live in small, industrial towns, cities and sailing ports. In the deep south of the verdant, the Forest Gnomes live in a vast network of small treehouse villages.
 
 The Dust Sea: This desert was once the home of a vast, magical civilization of which little is known. Their ruins and powerful magical artifacts remain, however, and the nomadic Tabaxi (Catfolk) may often be found in encampments near the ruins, searching beneath the dunes for the ancient secrets they hold.
 
