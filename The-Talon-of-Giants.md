@@ -5,7 +5,7 @@ A common legend states that, when giant beasts fought at the dawn of the world, 
 ## Regions 
 Dragon's Peace: The central region of the continent. This region is under the rule of the Metallic Dragons, who have forbidden the construction of permanent buildings. A hub for trade and diplomacy among the humanoids.
 
-The Dwarven Tunnels: The deep, underground mountain homelands of the Dwarves. Vast cities and mine networks stretch deep beneath the mountain peaks, connected to the seaport of Felrok's Landing by a grand railway leading from the mountains to the sea.
+The Dwarven Tunnels: The underground mountain homelands of the Dwarves. Vast cities and mine networks stretch deep beneath the mountain peaks, connected to the seaport of Felrok's Landing by a grand railway leading from the mountains to the sea.
 
 The Warring Kingdoms: Upon the death of the Human king Tarthus, he left behind neither children nor heir. His kingdom soon descended into chaos, with five lords now warring for the throne.
 
