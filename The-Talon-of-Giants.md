@@ -11,12 +11,12 @@ The Warring Kingdoms: Upon the death of the Human king Tarthus, he left behind n
 
 Feygarden: The enchanted forest home of the Elves and Fey Creatures. This forest once stretched north to Dragon's Peace, but four centuries ago the Mountain Dwarfs cleared a path to the sea, and relations between Dwarf and Elf have been tense ever since.
 
-The Verdant: The North Verdant is the green, pastoral home of the Halflings; a vast, agricultural garden of peaceful communities with large farms and well-kept groves. Further south, the Hill Gnomes live in small, industrial towns, cities and sailing ports. In the deep south of the verdant, the Forest Gnomes live in a vast network of small treehouse villages.
+The Verdant: The North Verdant is the green, pastoral home of the Halflings; an agricultural garden of rolling hills and peaceful communities with large farms and well-kept groves. Further south, the Hill Gnomes live in small, industrial towns, cities and sailing ports. In the deep south of the verdant, the Forest Gnomes live in a vast network of small treehouse villages.
 
-The Dust Sea: This desert was once the home of a vast, magical civilization of which little is known. Their ruins and powerful magical artifacts remain, however, and the nomadic Tabaxi (Catfolk) may often be found in encampments near the ruins, searching beneath the dunes for the ancient secrets they hold.
+The Dust Sea: This desert was once the home of a grand, magical civilization of which little is known. Their ruins and powerful magical artifacts remain, however, and the nomadic Tabaxi (Catfolk) may often be found in encampments near the ruins, searching beneath the dunes for the ancient secrets they hold.
 
-Deepmarsh: A vast, humid, subtropical swamp; home to the Orcs and the Lizardfolk. Prior to the death of the Human king Tarthus, a common punishment for humans found guilty of a crime would be banishment to this harsh and unforgiving region. Over time, those humans who could survive in the swamps integrated and intermarried with the local population and, by now, entire villages of so-called "Half-Orcs" are not an uncommon sight.
+Deepmarsh: An enormous, humid, subtropical swamp; home to the Orcs and the Lizardfolk. Prior to the death of the Human king Tarthus, a common punishment for humans found guilty of a crime would be banishment to this harsh and unforgiving region. Over time, those humans who could survive in the swamps integrated and intermarried with the local population and, by now, entire villages of so-called "Half-Orcs" are not an uncommon sight.
 
 Crown of the World: A land of fire and steep, volcanic mountains. Home of the Dragons, Humanoids are forbidden from entering this land (with the exception of a select few Dragonborn, who serve as messengers and diplomats between the Dragons and Humanoids).
 
-The Fangs: Very little is known about this ashen, volcanic wasteland. From the sea, it appears as a ring of sharp, jagged peaks known as "The Fangs." It is said that no adventurer foolish enough to venture here has ever returned.
+The Fangs: Very little is known about this ashen, volcanic wasteland. From the sea, it appears as a ring of sharp, jagged, fang-like peaks. It is said that no adventurer foolish enough to venture here has ever returned.
