@@ -1,3 +1,9 @@
+### Preliminary Time and Date (subject to player availability)
+Saturday, 6/20/2020, 5:00pm
+
+### Recap
+To be determined (based on player-character backstories).
+
 ### Starting Location
 Building: [The Thirsty Wyrm (Tavern)](https://github.com/jhuntdnd/talonofgiants/wiki/The-Thirsty-Wyrm-(Tavern))  
 Town: [Asmel's Pass Central Camp](https://github.com/jhuntdnd/talonofgiants/wiki/Asmel's-Pass-Central-Camp)  
