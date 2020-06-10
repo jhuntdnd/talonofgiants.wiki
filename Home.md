@@ -5,4 +5,4 @@ This will serve as a repository for world lore known to the player characters, c
 ## Important Links
 * [Current Session Info](https://github.com/jhuntdnd/talonofgiants/wiki/Current-Session)
 * [D&D 5e Basic Rules](https://media.wizards.com/2018/dnd/downloads/DnD_BasicRules_2018.pdf)
-* [Item Reference/Pricing](https://www.dndbeyond.com/equipment)
+* [Item Reference and Price Estimates](https://www.dndbeyond.com/equipment)
