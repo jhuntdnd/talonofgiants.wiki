@@ -1,8 +1,10 @@
 ### Starting Location
 Building: The Thirsty Wyrm (Tavern)  
 Town: [Asmel's Pass Central Camp](https://github.com/jhuntdnd/talonofgiants/wiki/Asmel's-Pass-Central-Camp)  
-Province: Dragon's Peace  
+Province: [Dragon's Peace](https://github.com/jhuntdnd/talonofgiants/wiki/Dragon's-Peace)  
 Continent: The Talon of Giants
 
 ### Player characters
-To be determined
+"Crisfire", Hald-Elf Bard, played by Luke
+"Osfyr", Half-Elf Paladin, played by Jon
+"Jendrick", Warforged Wizard, played by Wild Bill
