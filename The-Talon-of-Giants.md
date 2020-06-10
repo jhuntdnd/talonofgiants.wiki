@@ -9,7 +9,7 @@ The Dwarven Tunnels: The deep, underground mountain homelands of the Dwarves. Va
 
 The Warring Kingdoms: Upon the death of the Human king Tarthus, he left behind neither children nor heir. His kingdom soon descended into chaos, with five lords now warring for the throne.
 
-Feygarden: The enchanted forest home of the Elves. This forest once stretched north to Dragon's Peace, but four centuries ago the Mountain Dwarfs cleared a path to the sea, and relations between the two regions have been tense ever since.
+Feygarden: The enchanted forest home of the Elves. This forest once stretched north to Dragon's Peace, but four centuries ago the Mountain Dwarfs cleared a path to the sea, and relations between Dwarf and Elf have been tense ever since.
 
 The Verdant: The North Verdant is the green, pastoral home of the Halflings. A vast, agricultural garden of peaceful communities with large farms and well-kept groves. Further south, the Hill Gnomes live in small, industrial towns, cities and sailing ports. In the deep south of the verdant, the Forest Gnomes live in a vast network of small treehouse villages.
 
