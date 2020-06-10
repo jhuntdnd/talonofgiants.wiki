@@ -3,7 +3,7 @@
 A common legend states that, when giant beasts fought at the dawn of the world, the bird titan Syranita was struck down by the cyclops Helith and cast into the sea. Upon her death, she turned to stone, and her left claw became the landmass now known as The Talon of Giants.
 
 ## Regions 
-Dragon's Peace: the central region of the continent under the rule of the metallic Dragons. A hub for trade and diplomacy among the humanoids.
+Dragon's Peace: The central region of the continent. This region is under the rule of the Metallic Dragons, who have forbidden the construction of permanent buildings. A hub for trade and diplomacy among the humanoids.
 
 The Dwarven Tunnels: The deep, underground mountain homelands of the Dwarves. Vast cities and mine networks stretch deep beneath the mountain peaks, connected to the seaport of Felrok's Landing by a grand railway leading from the mountains to the sea.
 
