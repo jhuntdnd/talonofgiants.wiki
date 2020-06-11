@@ -5,8 +5,7 @@ A large, grassy plain flanked on the east and west by steep, jagged mountains. T
 Given that Asmel's Pass is a very heavily traveled trade route between the rich mines of The Dwarven Tunnels and the remainder of the southern continent, the central camp has evolved over time into an extremely popular trading hub for the merchants of Dragon's Peace, as well as their customers. If one has something which they are seeking to buy, there is a very good chance that it can be found here.
 
 ## Known Locations:
-* The Thirsty Wyrm (Tavern)
-
+* [The Thirsty Wyrm (Tavern)](https://github.com/jhuntdnd/talonofgiants/wiki/The-Thirsty-Wyrm-(Tavern))
 ## Known NPCs:
 * Glint Ambershard (Barkeep)
 * Beyla Ambershard (Barkeep)
