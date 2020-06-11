@@ -17,6 +17,6 @@ The Dust Sea: This desert was once the home of a grand, magical civilization of 
 
 Deepmarsh: An enormous, humid, subtropical swamp; home to the Orcs and the Lizardfolk. Prior to the death of the Human king Tarthus, a common punishment for humans found guilty of a crime would be banishment to this harsh and unforgiving region. Over time, those humans who could survive in the swamps integrated and intermarried with the local population and, by now, entire villages of so-called "Half-Orcs" are not an uncommon sight.
 
-Crown of the World: A land of fire and steep, volcanic mountains. Home of the Dragons, Humanoids are forbidden from entering this land (with the exception of a select few Dragonborn, who serve as messengers and diplomats between the Dragons and Humanoids).
+Crown of the World: This land of fire and steep, volcanic mountains is home to a number of ancient and powerful Dragons. Humanoids are forbidden from entering this land (with the exception of a select few Dragonborn, who serve as messengers and diplomats between the Dragons and Humanoids).
 
 The Fangs: Very little is known about this ashen, volcanic wasteland. From the sea, it appears as a ring of sharp, jagged, fang-like peaks. It is said that no adventurer foolish enough to venture here has ever returned.
